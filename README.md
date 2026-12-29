@@ -120,7 +120,7 @@ npm run dev
 ### Deploy
 1. **Conecte seu domínio** nas configurações do projeto
 2. **Configure variáveis de ambiente** no Supabase
-3. **Publique** usando o botão "Publish" no Lovable
+3. **Publique** os arquivos de `dist`, gerados com `npm run build`, na hospedagem
 
 ## 🛡️ Segurança
 
